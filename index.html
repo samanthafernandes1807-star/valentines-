@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For You 💐</title>
+  <style>
+    body {
+      background: #ffe6f0;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      padding-top: 40px;
+    }
+
+    h1 {
+      color: #d63384;
+    }
+
+    img {
+      width: 250px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+
+    #message {
+      display: none;
+      margin-top: 30px;
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      width: 80%;
+      margin-left: auto;
+      margin-right: auto;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    }
+
+    button {
+      padding: 10px 20px;
+      background: #ff4d88;
+      color: white;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>💐 This is for you 💐</h1>
+
+  <img src="https://images.pexels.com/photos/931162/pexels-photo-931162.jpeg" alt="Bouquet">
+
+  <p>Click the envelope 💌</p>
+
+  <button onclick="openLetter()">💌 Open Envelope</button>
+
+  <div id="message">
+    <h2>My Love,</h2>
+    <p>
+      Put your long emotional long-distance message here.
+      Tell him everything.
+      Make him cry a little.
+    </p>
+    <p>I love you more than distance could ever change.</p>
+  </div>
+
+  <script>
+    function openLetter() {
+      document.getElementById("message").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
